@@ -1,24 +1,18 @@
 package entity;
 
-import java.awt.Color;
-import java.awt.Graphics;
-
 public class Bullet extends Entity {
-    private int speedY;
-    public boolean isEnemy;
+    public int vx;
+    public int vy;
 
-    public Bullet(int x, int y, int width, int height, int speedY, boolean isEnemy) {
+    public Bullet(int x, int y, int width, int height, int vy) {
         super(x, y, width, height);
-        this.speedY = speedY;
-        this.isEnemy = isEnemy;
+        this.vx = 0;
+        this.vy = vy;
     }
 
-    public void update() {
-        y += speedY;
-    }
-
-    public void draw(Graphics g) {
-        g.setColor(isEnemy ? Color.RED : Color.YELLOW);
-        g.fillRect(x, y, width, height);
+    public Bullet(int x, int y, int width, int height, int vx, int vy) {
+        super(x, y, width, height);
+        this.vx = vx;
+        this.vy = vy;
     }
 }
