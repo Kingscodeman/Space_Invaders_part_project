@@ -1,0 +1,9 @@
+# Ignore all compiled Java class files
+*.class
+
+# Ignore everything inside the backup folder
+/SpaceInvader_Backup/
+/SpaceInvader_Backup/**
+
+# If using full Windows path context, this matches the project subfolder name
+SpaceInvader_Backup/
