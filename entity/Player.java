@@ -5,6 +5,7 @@ import java.awt.Graphics;
 
 public class Player extends Entity {
     private int speed = 5;
+    public int lives = 3;
 
     public Player(int x, int y, int width, int height) {
         super(x, y, width, height);
