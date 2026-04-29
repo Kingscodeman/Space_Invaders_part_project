@@ -15,4 +15,8 @@ public abstract class Entity {
     public Rectangle getBounds() {
         return new Rectangle(x, y, width, height);
     }
+
+    public Rectangle bounds() {
+        return new Rectangle(x, y, width, height);
+    }
 }
